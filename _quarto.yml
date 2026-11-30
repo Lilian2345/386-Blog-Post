@@ -7,9 +7,13 @@ website:
   navbar:
     left:
       - href: about.qmd
-        text: Home
-      - projects.qmd
-      - about.qmd
+        text: About
+      - href: blog_post.qmd
+        text: ML Tutorial
+      - href: data_acquisition_blog_post.qmd
+        text: Census Data Analysis
+      - href: book_reflection.qmd
+        text: Book Reflection
 
 format:
   html:
