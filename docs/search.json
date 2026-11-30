@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Lily Walker",
-    "section": "",
-    "text": "Lily Walker lalala"
-  },
-  {
     "objectID": "blog_post.html",
     "href": "blog_post.html",
     "title": "Building a Simple Machine Learning Model in Python",
@@ -49,17 +42,66 @@
     "text": "We can use the .predict() method to generate predictions for our test observations. Before interpreting the results, it’s important to choose appropriate evaluation metrics.\nBecause we’re predicting continuous house prices, this is a regression problem. So, we’ll use three common regression metrics:\n\nMean Absolute Error (MAE): The average absolute difference between predicted and actual values. Lower is better.\nRoot Mean Squared Error (RMSE): Measures prediction error while penalizing larger errors more heavily. Lower is better.\n(R^2): Measures how much variation in the target is explained by the model relative to a baseline that predicts the target mean. A value closer to 1 generally indicates a better fit.\n\nThe following code calculates all three metrics for each model:\n\nmodels = {\n    \"Linear Regression\": LRmodel, \n    \"Decision Tree Regressor\": DTmodel, \n    \"KNN Regressor\": Kmodel\n}\n\nresults = []\n\nfor name, model in models.items():\n    y_pred = model.predict(X_test)\n\n    mae = mean_absolute_error(y_test, y_pred)\n    rmse = mean_squared_error(y_test, y_pred) ** 0.5\n    r2 = r2_score(y_test, y_pred)\n\n    results.append({\n        \"Model\": name,\n        \"MAE\": mae,\n        \"RMSE\": rmse,\n        \"R²\": r2\n    })\n\nresults_df = pd.DataFrame(results)\ndisplay(results_df.round(3))\nWe can compare the models using the resulting table. A lower MAE or RMSE means the model’s predictions are closer to the actual values on average, while a higher (R^2) generally indicates a better fit.\nYou can also compare training and testing performance to check for potential overfitting:\nfor name, model in models.items():\n    train_r2 = model.score(X_train, y_train)\n    test_r2 = model.score(X_test, y_test)\n\n    print(f\"{name}\")\n    print(f\"  Training R²: {train_r2:.3f}\")\n    print(f\"  Testing R²:  {test_r2:.3f}\")\nIf a model performs much better on the training set than on the test set, it may be overfitting—aka learning patterns specific to its training observations rather than generalizable relationships. A decision tree, for example, can become very complex and memorize its training data, resulting in a nearly perfect training accuracy, but a not so perfect testing accuracy.\nTo avoid this, you can tune the model’s hyperparameters—the configuration settings defined before training that control how a model learns. For instance, setting DecisionTreeRegressor(max_depth=5) constrains the tree’s depth, preventing it from over-memorizing the training data and improving its ability to generalize to unseen test data."
   },
   {
-    "objectID": "blog_post.html#step-5-interpret-predictions-and-results",
-    "href": "blog_post.html#step-5-interpret-predictions-and-results",
-    "title": "Building a Simple Machine Learning Model in Python",
-    "section": "",
-    "text": "Metrics help us compare models, but inspecting individual predictions can make the results easier to understand.\nLet’s compare the actual and predicted values for the first five test observations using our Linear Regression model.\nWe can also examine which features have the strongest influence on our Linear Regression model’s predictions by looking at its coefficients:\ncoefficients = pd.DataFrame({\n    \"Feature\": X.columns,\n    \"Coefficient\": LRmodel.coef_\n})\n\ndisplay(coefficients)\nA coefficient represents the expected change in the model’s predicted target for a one-unit increase in that feature, holding the other features constant. Because our features use different units, coefficient magnitudes alone should not be used to determine which feature is most important. Coefficients also describe model relationships, not necessarily causal effects.\nOne final consideration: KNN is sensitive to feature scales, and our dataset includes variables measured in meters, years, and geographic degrees. Standardizing the features may improve KNN performance. For a fair comparison, preprocessing should be incorporated into a model pipeline and fitted using training data only."
-  },
-  {
     "objectID": "blog_post.html#conclusion",
     "href": "blog_post.html#conclusion",
     "title": "Building a Simple Machine Learning Model in Python",
     "section": "",
     "text": "We’ve taken a dataset from the UCI Machine Learning Repository and used it to train, evaluate, and interpret three machine learning models. The workflow is broadly applicable to other predictive modeling tasks: load your data, prepare features and targets, split the observations, train a model, and evaluate its predictions.\nThe most important takeaway is that building a model is only one part of machine learning. Understanding its errors, comparing appropriate metrics, and checking whether it generalizes to unseen data are equally important.\nAs a next step, try changing the train-test split or tuning the Decision Tree and KNN models. You could also explore another dataset from the UCI Machine Learning Repository and apply the same workflow to a new prediction problem."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Lily Walker",
+    "section": "",
+    "text": "Lily Walker lalala"
+  },
+  {
+    "objectID": "book_reflection.html",
+    "href": "book_reflection.html",
+    "title": "What I Learned from [Book Title]",
+    "section": "",
+    "text": "[Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]"
+  },
+  {
+    "objectID": "book_reflection.html#introduction",
+    "href": "book_reflection.html#introduction",
+    "title": "What I Learned from [Book Title]",
+    "section": "",
+    "text": "[Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]"
+  },
+  {
+    "objectID": "book_reflection.html#main-idea-1",
+    "href": "book_reflection.html#main-idea-1",
+    "title": "What I Learned from [Book Title]",
+    "section": "[Main Idea 1]",
+    "text": "[Main Idea 1]\n[Discuss an important idea from the book. Explain the author’s argument and connect it to data science.]"
+  },
+  {
+    "objectID": "book_reflection.html#main-idea-2",
+    "href": "book_reflection.html#main-idea-2",
+    "title": "What I Learned from [Book Title]",
+    "section": "[Main Idea 2]",
+    "text": "[Main Idea 2]\n[Discuss another important idea, example, or argument. What does it help us understand about responsible data science?]"
+  },
+  {
+    "objectID": "book_reflection.html#applying-these-ideas",
+    "href": "book_reflection.html#applying-these-ideas",
+    "title": "What I Learned from [Book Title]",
+    "section": "Applying These Ideas",
+    "text": "Applying These Ideas\n[What might you do differently in your own work? Identify specific practices, questions, or habits you want to carry forward.]"
+  },
+  {
+    "objectID": "book_reflection.html#questions-and-criticisms",
+    "href": "book_reflection.html#questions-and-criticisms",
+    "title": "What I Learned from [Book Title]",
+    "section": "Questions and Criticisms",
+    "text": "Questions and Criticisms\n[What did you disagree with? Were there arguments that seemed incomplete, overly simplistic, or difficult to apply in practice?]"
+  },
+  {
+    "objectID": "book_reflection.html#conclusion",
+    "href": "book_reflection.html#conclusion",
+    "title": "What I Learned from [Book Title]",
+    "section": "Conclusion",
+    "text": "Conclusion\n[Summarize what you took away from the book and how it changed or reinforced your thinking.]"
   }
 ]

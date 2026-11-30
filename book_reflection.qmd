@@ -1,0 +1,33 @@
+---
+title: "What I Learned from [Book Title]"
+author: "Lily Walker"
+date: 2026-11-30
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+## Introduction
+
+[Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]
+
+## [Main Idea 1]
+
+[Discuss an important idea from the book. Explain the author's argument and connect it to data science.]
+
+## [Main Idea 2]
+
+[Discuss another important idea, example, or argument. What does it help us understand about responsible data science?]
+
+## Applying These Ideas
+
+[What might you do differently in your own work? Identify specific practices, questions, or habits you want to carry forward.]
+
+## Questions and Criticisms
+
+[What did you disagree with? Were there arguments that seemed incomplete, overly simplistic, or difficult to apply in practice?]
+
+## Conclusion
+
+[Summarize what you took away from the book and how it changed or reinforced your thinking.]
