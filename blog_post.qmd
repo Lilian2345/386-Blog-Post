@@ -8,8 +8,6 @@ format:
     code-fold: false
 ---
 
-# Building a Simple Machine Learning Model in Python
-
 ## Introduction
 
 Machine learning allows us to use patterns in existing data to make predictions about new observations. For example, a real estate company might want to estimate property values based on a house's age, location, and proximity to public transportation. Instead of manually estimating every property, we can train a machine learning model to identify relationships between these features and historical house prices.

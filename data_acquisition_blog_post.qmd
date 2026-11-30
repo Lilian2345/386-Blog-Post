@@ -1,6 +1,11 @@
 ---
 title: "Education and Household Income Across the United States"
 author: "Lily Walker"
+date: "2026-11-10"
+format:
+  html:
+    toc: true
+    code-fold: false
 ---
 
 # Education and Household Income Across the United States
