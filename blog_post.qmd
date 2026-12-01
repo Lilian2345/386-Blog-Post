@@ -28,7 +28,7 @@ pip install ucimlrepo pandas scikit-learn
 
 Next, import the libraries and retrieve the dataset:
 
-```python
+```{python}
 import pandas as pd
 from ucimlrepo import fetch_ucirepo
 
@@ -65,7 +65,7 @@ Before training a model, we need to separate the variables we want to use for pr
 
 For this example, we'll exclude the `No` column because it is an observation identifier rather than a meaningful property characteristic.
 
-```python
+```{python}
 X = real_estate.drop(
     columns=['No', 'Y house price of unit area']
 )
@@ -79,7 +79,7 @@ However, preprocessing depends on the dataset and model. For example, if a datas
 
 Now, we'll divide our data into training and testing sets.
 
-```python
+```{python}
 X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, random_state=42
 )
@@ -95,7 +95,7 @@ Some machine learning models, such as K-Nearest Neighbors (KNN), are sensitive t
 
 Standardization puts features on a common scale by subtracting the mean and dividing by the standard deviation. The resulting features have a mean of approximately 0 and a standard deviation of 1.
 
-```python
+```{python}
 from sklearn.preprocessing import StandardScaler
 
 scaler = StandardScaler()
@@ -120,7 +120,7 @@ Now we can train our models. Each algorithm approaches prediction differently:
 
 We'll initialize each model and fit it to our training data using `.fit()`.
 
-```python
+```{python}
 LRmodel = LinearRegression()            # choose an ML model
 LRmodel.fit(X_train, y_train)           # fit the model on the training data
 
@@ -145,7 +145,7 @@ Because we're predicting continuous house prices, this is a **regression problem
 
 The following code calculates all three metrics for each model:
 
-```python
+```{python}
 
 models = {
     "Linear Regression": LRmodel, 
@@ -178,7 +178,7 @@ We can compare the models using the resulting table. A lower MAE or RMSE means t
 
 You can also compare training and testing performance to check for potential overfitting:
 
-```python
+```{python}
 for name, model in models.items():
     train_r2 = model.score(X_train, y_train)
     test_r2 = model.score(X_test, y_test)
