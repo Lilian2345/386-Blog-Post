@@ -270,7 +270,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="population-and-income-across-states" class="level3">
 <h3 class="anchored" data-anchor-id="population-and-income-across-states">Population and Income Across States</h3>
 <p>First, I compared population and median household income across the geographic areas in the dataset. I converted population into millions and income into thousands of dollars to make the charts easier to read.</p>
-<div id="0b420db3" class="cell" data-execution_count="1">
+<div id="225c3b82" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
@@ -327,7 +327,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="educational-attainment-and-income" class="level3">
 <h3 class="anchored" data-anchor-id="educational-attainment-and-income">Educational Attainment and Income</h3>
 <p>Next, I examined how each educational attainment category was associated with median household income. I created scatterplots with linear regression lines to visualize the relationships. I also calculated correlation coefficients to measure the strength and direction of each linear association.</p>
-<div id="712c77db" class="cell" data-execution_count="2">
+<div id="9af1b71b" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>education_vars <span class="op">=</span> {</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"less_than_hs_pct"</span>: <span class="st">"Less Than High School"</span>,</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"hs_to_associates_pct"</span>: <span class="st">"High School Through Associate's"</span>,</span>
