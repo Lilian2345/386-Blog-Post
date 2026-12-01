@@ -11,8 +11,6 @@ format:
 
 ## Introduction
 
-[Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]
-
 **Weapons of Math Destruction** is a 2016 book by mathematician and data scientist Cathy O'Neil. It examines how mathematical models and algorithms are often treated as objective and unbiased, when in reality, they can reinforce existing inequalities and cause significant harm to society.
 
 I chose this book because the ethics of algorithms is a topic that interests me and has become increasingly relevant as technology advances. With the growing use of artificial intelligence and large language models, it is important to consider how biases in training data can carry over into the systems we use and the decisions they influence. Even when developers don't intentionally introduce bias, algorithms can reflect and reinforce inequalities that already exist in society.
@@ -35,7 +33,7 @@ O'Neil identifies three important characteristics that, when combined, make a mo
 
 2. **Scale:** Models can affect large numbers of people, sometimes across entire populations. Large language models (LLMs) are a good example of this. Millions of people use tools like ChatGPT, Claude, and Gemini for everything from answering questions to making decisions. As a result, biases reflected in these models can reach a massive audience and influence how people receive and interpret information.
 
-3. **Damage:** Models can have serious consequences for the people affected by them, particularly when those people have little ability to challenge their outcomes. In her discussion of predictive policing in chapter 5, O'Neil describes how algorithms can direct increased police attention toward certain neighborhoods based on historical crime data. This creates a feedback loop: increased police presence leads to more recorded incidents, which can then reinforce the model's original predictions.
+3. **Damage:** Models can have serious consequences for the people affected by them, particularly when those people have little ability to challenge their outcomes. In her discussion of predictive policing, O'Neil describes how algorithms can direct increased police attention toward certain neighborhoods based on historical crime data. This creates a feedback loop: increased police presence leads to more recorded incidents, which can then reinforce the model's original predictions (Chapter 5, "Civilian Casualties").
 
 These characteristics show that a model's impact goes beyond its predictions. Data scientists must consider not only how well a model performs, but also how it affects the people who use it or are impacted by it.
 
@@ -59,5 +57,5 @@ This book reinforced my interest in the ethical side of data science and made me
 
 ## Further Reading & Links
 
-* **About the Book:** [*Weapons of Math Destruction*](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/) — Publisher overview, synopsis, and book details via Penguin Random House.
+* **About the Book:** [Weapons of Math Destruction](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/) — Publisher overview, synopsis, and book details via Penguin Random House.
 * **About the Author:** [Cathy O'Neil](https://cathyoneil.org/) — Official website featuring her writing, talks, and work on algorithmic accountability.
