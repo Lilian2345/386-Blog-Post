@@ -23,7 +23,7 @@ My interest in this topic also comes from previously researching the role of soc
 
 [Discuss an important idea from the book. Explain the author's argument and connect it to data science.]
 
-One of O'Neil's cental arguments is that mathematical models are often perceived as objective because they rely on data, statistics, and mathematical calculations. However, models are created by people, and people make subjective decisions about which variables to include, which outcomes to predict or optimize, what data to use for training, and how to interpret and act on the results. Because models reflect the decisions and assumptions of the people who create them, they can be mathematically sound and still produce unfair outcomes.
+One of O'Neil's central arguments is that mathematical models are often perceived as objective because they rely on data, statistics, and mathematical calculations. However, models are created by people, and people make subjective decisions about which variables to include, which outcomes to predict or optimize, what data to use for training, and how to interpret and act on the results. Because models reflect the decisions and assumptions of the people who create them, they can be mathematically sound and still produce unfair outcomes.
 
 This is especially relevant to statistical modeling and machine learning because it is easy to focus on how well a model performs without considering what is actually being measured or what the results mean. For example, a model might have high predictive accuracy but still systematically disadvantage certain groups of people. As data scientists, it is important to look beyond performance metrics and consider the assumptions built into our models, the data we use, and the people who may be affected by the results.
 
@@ -31,7 +31,7 @@ This is especially relevant to statistical modeling and machine learning because
 
 [Discuss another important idea, example, or argument. What does it help us understand about responsible data science?]
 
-O'Neil identifies three important characteristics that, when cobinded, make a model particularly dangerous.
+O'Neil identifies three important characteristics that, when combined, make a model particularly dangerous.
 
 1. **Opacity**: People affected by a model often don't understand how it works or how decisions are made. For example, social media platforms use complex algorithms to determine what content appears in users' feeds, but the specific factors influencing these recommendations are largely hidden from users. This makes it difficult to understand why certain content is promoted and how these algorithms might influence the information people see.
 
