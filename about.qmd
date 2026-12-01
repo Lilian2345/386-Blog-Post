@@ -1,2 +1,43 @@
-Lily Walker
-lalala
+---
+title: "Lily Walker"
+subtitle: "Data Science & Economics | Brigham Young University"
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/lilian2345
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/lilywalker123/
+    - icon: envelope
+      text: Email
+      href: mailto:lilywalker6379@gmail.com
+---
+
+## About Me
+
+I’m a Data Science and Economics student from Brigham Young University. My background blends statistical modeling, econometric analysis, and software development to turn complex datasets into practical, actionable insights.
+
+During my time at BYU, I gained hands-on industry and academic experience working as a Data Analyst for BYU Broadcasting and as a Statistics Research Assistant for Dr. David B. Dahl—focusing on Bayesian nonparametric clustering models—alongside roles as a Teaching Assistant and Economics Research Assistant. Across my work and projects, I’ve built a strong foundation in bridging formal mathematical theory with reproducible programming in Python, R, C++, Stata, and SQL, from analyzing U.S. Census demographic data to developing algorithmic tools and interactive dashboards.
+
+I’m passionate about solving real-world problems at the intersection of data, technology, and economics. Feel free to explore my portfolio or reach out to connect!
+
+---
+
+## Experience & Education
+
+**Brigham Young University** | Provo, UT  
+*B.S. in Data Science & Economics*
+
+* **Data Analyst** — BYU Broadcasting (BYUB)
+* **Statistics Research Assistant** — Dr. David B. Dahl (Bayesian nonparametric clustering models)
+* **Economics Research Assistant & Teaching Assistant** — Brigham Young University
+
+---
+
+## Technical Skills
+
+* **Languages:** Python, R, C++, SQL, Stata
+* **Data Science & ML:** Pandas, NumPy, Scikit-learn, tidyverse, Quarto, Bayesian Modeling, Econometrics
+* **Visualization & BI:** Matplotlib, Seaborn, ggplot2, Domo, Git/GitHub
