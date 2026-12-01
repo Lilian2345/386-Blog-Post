@@ -1,7 +1,8 @@
 ---
-title: "What I Learned from [Book Title]"
+title: "Weapons of Math Destruction: Book Reflection"
 author: "Lily Walker"
 date: 2026-11-30
+categories: [Data Science, Statistics, Ethics]
 format:
   html:
     toc: false
@@ -12,13 +13,34 @@ format:
 
 [Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]
 
-## [Main Idea 1]
+Weapons of Math Destruction is a 2016 book by mathematician and data scientist Cathy O'Neil. It examines how mathematical models and algorithms are often treated as objective and unbiased, when in reality, they can reinforce existing inequalities and cause significant harm to society.
+
+I chose this book because the ethics of algorithms is a topic that interests me and has become increasingly relevant as technology advances. With the growing use of artificial intelligence and large language models, it is important to consider how biases in training data can carry over into the systems we use and the decisions they influence. Even when developers don't intentionally introduce bias, algorithms can reflect and reinforce inequalities that already exist in society.
+
+My interest in this topic also comes from previously researching the role of social media algorithms in political polarization. That experience made me curious about the broader influence algorithms have on society and the responsibility developers have for the systems they create. I wanted to better understand how data scientists can identify potential biases in their models and prevent them from causing harm.
+
+## Mathematical Models aren't necessarily objective
 
 [Discuss an important idea from the book. Explain the author's argument and connect it to data science.]
 
-## [Main Idea 2]
+One of O'Neil's cental arguments is that mathematical models are often perceived as objective because they rely on data, statistics, and mathematical calculations. However, models are created by people, and people make subjective decisions about which variables to include, which outcomes to predict or optimize, what data to use for training, and how to interpret and act on the results. Because models reflect the decisions and assumptions of the people who create them, they can be mathematically sound and still produce unfair outcomes.
+
+This is especially relevant to statistical modeling and machine learning because it is easy to focus on how well a model performs without considering what is actually being measured or what the results mean. For example, a model might have high predictive accuracy but still systematically disadvantage certain groups of people. As data scientists, it is important to look beyond performance metrics and consider the assumptions built into our models, the data we use, and the people who may be affected by the results.
+
+## Characteristics of harmful models
 
 [Discuss another important idea, example, or argument. What does it help us understand about responsible data science?]
+
+O'Neil identifies three important characteristics that, when cobinded, make a model particularly dangerous.
+
+1. **Opacity**: People affected by a model often don't understand how it works or how decisions are made. For example, hiring algorithms may screen out job applicants without explaining why they were rejected or what criteria were used to evaluate them. This makes it difficult for individuals to recognize unfair treatment or challenge a decision.
+
+2. **Scale**: Models can affect large numbers of people, sometimes across entire populations. Large language models (LLMs) are a good example of this. Millions of people use tools like ChatGPT, Claude, and Gemini for everything from answering questions to making decisions. As a result, biases reflected in these models can reach a massive audience and influence how people receive and interpret information.
+
+3. **Damage**: Models can have serious consequences for the people affected by them, particularly when those people have little ability to challenge their outcomes. In her discussion of predictive policing, O'Neil describes how algorithms can direct increased police attention toward certain neighborhoods based on historical crime data. This can reinforce existing inequalities, as increased police presence leads to more recorded incidents, which can then reinforce the model's original predictions.
+
+These characteristics show that a model's impact goes beyond its predictions. Data scientists must consider not only how well a model performs, but also how it affects the people who use it or are impacted by it.
+
 
 ## Applying These Ideas
 
