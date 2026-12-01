@@ -1,5 +1,5 @@
 ---
-title: "Weapons of Math Destruction: Book Reflection"
+title: "Book Reflection: Weapons of Math Destruction"
 author: "Lily Walker"
 date: 2026-11-30
 categories: [Data Science, Statistics, Ethics]
@@ -13,47 +13,39 @@ format:
 
 [Introduce the book, its author, and the central idea that stood out to you. Explain why you chose this book.]
 
-Weapons of Math Destruction is a 2016 book by mathematician and data scientist Cathy O'Neil. It examines how mathematical models and algorithms are often treated as objective and unbiased, when in reality, they can reinforce existing inequalities and cause significant harm to society.
+**Weapons of Math Destruction** is a 2016 book by mathematician and data scientist Cathy O'Neil. It examines how mathematical models and algorithms are often treated as objective and unbiased, when in reality, they can reinforce existing inequalities and cause significant harm to society.
 
 I chose this book because the ethics of algorithms is a topic that interests me and has become increasingly relevant as technology advances. With the growing use of artificial intelligence and large language models, it is important to consider how biases in training data can carry over into the systems we use and the decisions they influence. Even when developers don't intentionally introduce bias, algorithms can reflect and reinforce inequalities that already exist in society.
 
 My interest in this topic also comes from previously researching the role of social media algorithms in political polarization. That experience made me curious about the broader influence algorithms have on society and the responsibility developers have for the systems they create. I wanted to better understand how data scientists can identify potential biases in their models and prevent them from causing harm.
 
-## Mathematical Models aren't necessarily objective
-
-[Discuss an important idea from the book. Explain the author's argument and connect it to data science.]
+## Mathematical Models Aren't Necessarily Objective
 
 One of O'Neil's central arguments is that mathematical models are often perceived as objective because they rely on data, statistics, and mathematical calculations. However, models are created by people, and people make subjective decisions about which variables to include, which outcomes to predict or optimize, what data to use for training, and how to interpret and act on the results. Because models reflect the decisions and assumptions of the people who create them, they can be mathematically sound and still produce unfair outcomes.
 
-This is especially relevant to statistical modeling and machine learning because it is easy to focus on how well a model performs without considering what is actually being measured or what the results mean. For example, a model might have high predictive accuracy but still systematically disadvantage certain groups of people. As data scientists, it is important to look beyond performance metrics and consider the assumptions built into our models, the data we use, and the people who may be affected by the results.
+O'Neil illustrates this through college rankings, which use selected measurements to determine how universities compare. Colleges may change their behavior to improve their rankings, showing how models can influence the very systems they are intended to measure (Chapter 3, "Arms Race").
 
-## Characteristics of harmful models
+This is also relevant to statistical modeling and machine learning, where it is easy to focus on how well a model performs without considering what is actually being measured or what the results mean. A model might have high predictive accuracy but still systematically disadvantage certain groups of people. As data scientists, it is important to look beyond performance metrics and consider the assumptions built into our models, the data we use, and the people who may be affected by the results.
 
-[Discuss another important idea, example, or argument. What does it help us understand about responsible data science?]
+## Characteristics of Harmful Models
 
-O'Neil identifies three important characteristics that, when combined, make a model particularly dangerous.
+O'Neil identifies three important characteristics that, when combined, make a model particularly dangerous:
 
-1. **Opacity**: People affected by a model often don't understand how it works or how decisions are made. For example, social media platforms use complex algorithms to determine what content appears in users' feeds, but the specific factors influencing these recommendations are largely hidden from users. This makes it difficult to understand why certain content is promoted and how these algorithms might influence the information people see.
+1. **Opacity:** People affected by a model often don't understand how it works or how decisions are made. For example, social media platforms use complex algorithms to determine what content appears in users' feeds, but the specific factors influencing these recommendations are largely hidden from users. This makes it difficult to understand why certain content is promoted and how these algorithms might influence the information people see.
 
-2. **Scale**: Models can affect large numbers of people, sometimes across entire populations. Large language models (LLMs) are a good example of this. Millions of people use tools like ChatGPT, Claude, and Gemini for everything from answering questions to making decisions. As a result, biases reflected in these models can reach a massive audience and influence how people receive and interpret information.
+2. **Scale:** Models can affect large numbers of people, sometimes across entire populations. Large language models (LLMs) are a good example of this. Millions of people use tools like ChatGPT, Claude, and Gemini for everything from answering questions to making decisions. As a result, biases reflected in these models can reach a massive audience and influence how people receive and interpret information.
 
-3. **Damage**: Models can have serious consequences for the people affected by them, particularly when those people have little ability to challenge their outcomes. In her discussion of predictive policing, O'Neil describes how algorithms can direct increased police attention toward certain neighborhoods based on historical crime data. This can reinforce existing inequalities, as increased police presence leads to more recorded incidents, which can then reinforce the model's original predictions.
+3. **Damage:** Models can have serious consequences for the people affected by them, particularly when those people have little ability to challenge their outcomes. In her discussion of predictive policing in chapter 5, O'Neil describes how algorithms can direct increased police attention toward certain neighborhoods based on historical crime data. This creates a feedback loop: increased police presence leads to more recorded incidents, which can then reinforce the model's original predictions.
 
 These characteristics show that a model's impact goes beyond its predictions. Data scientists must consider not only how well a model performs, but also how it affects the people who use it or are impacted by it.
 
-
 ## Applying These Ideas
-
-[What might you do differently in your own work? Identify specific practices, questions, or habits you want to carry forward.]
 
 As a future data scientist, I think it is important to consider the potential consequences of a model, not just its performance. I want to make a habit of asking what a model is designed to accomplish, who it might affect, and whether it could produce unfair outcomes. I also want to be more intentional about the data and variables I use, considering whether they could introduce bias or disadvantage certain groups. Ultimately, I want to look beyond whether a model works and consider whether it should be used in the first place.
 
-Another thing I want to consider when working with data is the incentives behind the models being developed. It is important to ask who benefits from a model and who bears the costs when it produces harmful outcomes. A company might develop an algorithm that successfully increases engagement or profits without considering the broader consequences for its users. I think understanding these incentives is just as important as understanding how the model itself works. 
-
+Beyond the technical decisions involved in building a model, I also want to consider the financial incentives behind it. It is important to ask who benefits from a model and who bears the costs when it produces harmful outcomes. A company might develop an algorithm that increases engagement or profits without considering the broader consequences for its users. O'Neil illustrates this through online advertising that targets vulnerable consumers with ads for for-profit colleges and payday loans (Chapter 4, "Propaganda Machine"). This shows why understanding a model's financial incentives is just as important as understanding how it works.
 
 ## Questions and Criticisms
-
-[What did you disagree with? Were there arguments that seemed incomplete, overly simplistic, or difficult to apply in practice?]
 
 Although I agree with O'Neil's argument that mathematical models can reinforce existing inequalities, I think it is important to recognize that models can also have significant benefits. Predictive models and algorithms can improve decision-making, increase efficiency, and help solve problems that would otherwise be difficult to address. I don't think the solution is to avoid using these models, but rather to understand their limitations and make sure they are used responsibly.
 
@@ -61,8 +53,11 @@ I also wonder whether it is possible to eliminate bias from models entirely. Eve
 
 ## Conclusion
 
-[Summarize what you took away from the book and how it changed or reinforced your thinking.]
-
 My biggest takeaway from Weapons of Math Destruction is that a model's accuracy does not necessarily make it fair or beneficial. The decisions made during development, the goals a model is designed to achieve, and the way its results are used can all have consequences beyond what the developers originally intended.
 
 This book reinforced my interest in the ethical side of data science and made me more aware of the responsibility that comes with building models. As I continue studying statistics and machine learning, I want to remember that evaluating a model requires more than looking at its performance metrics. I also need to consider who benefits from it, who might be harmed by it, and whether it is being used appropriately. 
+
+## Further Reading & Links
+
+* **About the Book:** [*Weapons of Math Destruction*](https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/) — Publisher overview, synopsis, and book details via Penguin Random House.
+* **About the Author:** [Cathy O'Neil](https://cathyoneil.org/) — Official website featuring her writing, talks, and work on algorithmic accountability.

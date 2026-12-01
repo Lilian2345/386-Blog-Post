@@ -121,6 +121,8 @@ Now we can train our models. Each algorithm approaches prediction differently:
 We'll initialize each model and fit it to our training data using `.fit()`.
 
 ```{python}
+#| output: false
+
 LRmodel = LinearRegression()            # choose an ML model
 LRmodel.fit(X_train, y_train)           # fit the model on the training data
 
@@ -141,7 +143,7 @@ Because we're predicting continuous house prices, this is a **regression problem
 
 - **Mean Absolute Error (MAE):** The average absolute difference between predicted and actual values. Lower is better.
 - **Root Mean Squared Error (RMSE):** Measures prediction error while penalizing larger errors more heavily. Lower is better.
-- **\(R^2\):** Measures how much variation in the target is explained by the model relative to a baseline that predicts the target mean. A value closer to 1 generally indicates a better fit.
+- **$R^2$:** Measures how much variation in the target is explained by the model relative to a baseline that predicts the target mean. A value closer to 1 generally indicates a better fit.
 
 The following code calculates all three metrics for each model:
 
